@@ -1,0 +1,11 @@
+Analysis_Type,Stratum,Outcome,N,FirstStage_F,TE_or_RD_pp,CI_Low,CI_High,P_Value,IIE_pp,IDE_pp,Notes
+"Hospital Preference IV (2SRI, eICU-CRD)",Phase 1 (0–24h Hyper vs Cryst),mort_hosp,52495,2209.3,-4.0,-19.63,11.64,0.6163,,,aOR=0.518
+"Hospital Preference IV (2SRI, eICU-CRD)",Phase 1 (0–24h Hyper vs Cryst),make30,52495,2209.3,-9.37,-19.96,1.22,0.083,,,aOR=0.243
+"Hospital Preference IV (2SRI, eICU-CRD)",Phase 2 (24–48h Hyper+Diu vs Diu),mort_hosp,6571,311.9,-1.03,-10.64,8.57,0.833,,,aOR=0.895
+"Hospital Preference IV (2SRI, eICU-CRD)",Phase 2 (24–48h Hyper+Diu vs Diu),make30,6571,311.9,-5.29,-16.67,6.1,0.3629,,,aOR=0.656
+Reverse-Causality / Ideal Target Mediation (3-DB),Preserved Renal & Diuresis (Cr<1.5 & Out≥1L),mort_hosp,15588,,2.99,-0.04,6.02,0.053,0.13,2.86,Δ48hNetBal=+0.31L; IDE_P=0.0626
+Reverse-Causality / Ideal Target Mediation (3-DB),Preserved Renal & Diuresis (Cr<1.5 & Out≥1L),make30,15588,,8.1,4.01,12.19,0.0001,0.13,7.97,Δ48hNetBal=+0.31L; IDE_P=0.0001
+Reverse-Causality / Ideal Target Mediation (3-DB),Ideal Target (Alb<2.5 g/dL & Cr<1.5),mort_hosp,1464,,7.04,-2.63,16.71,0.1537,0.12,6.92,Δ48hNetBal=+0.21L; IDE_P=0.1512
+Reverse-Causality / Ideal Target Mediation (3-DB),Ideal Target (Alb<2.5 g/dL & Cr<1.5),make30,1464,,10.38,1.38,19.38,0.0237,0.13,10.25,Δ48hNetBal=+0.21L; IDE_P=0.0175
+Reverse-Causality / Ideal Target Mediation (3-DB),Non-Cirrhotic & Preserved Renal (Cr<1.5),mort_hosp,18012,,0.44,-2.12,2.99,0.7387,0.11,0.32,Δ48hNetBal=+0.33L; IDE_P=0.8073
+Reverse-Causality / Ideal Target Mediation (3-DB),Non-Cirrhotic & Preserved Renal (Cr<1.5),make30,18012,,6.47,2.57,10.36,0.0011,0.19,6.28,Δ48hNetBal=+0.33L; IDE_P=0.0016
