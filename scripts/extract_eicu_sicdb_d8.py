@@ -314,9 +314,9 @@ def extract_sicdb():
             continue
         cid = r["CaseID"]
         icd = (r.get("ICD10Main") or "").upper()
-        mort_hosp = 1 if r.get("DischargeState") == "2215" else 0
+        mort_hosp = 1 if r.get("HospitalDischargeType") == "3130" else 0
         ood = r.get("OffsetOfDeath")
-        mort_28d = 1 if (mort_hosp == 1 or (ood and float(ood) <= 28*86400)) else 0
+        mort_28d = 1 if (ood and float(ood) <= 28*86400) else 0
         crrt_h = float(r.get("HoursOfCRRT") or 0)
         wt_g = float(r.get("WeightOnAdmission") or 0)
         wt_kg = wt_g / 1000.0 if 30000 <= wt_g <= 250000 else np.nan

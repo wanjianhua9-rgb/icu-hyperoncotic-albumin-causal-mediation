@@ -1,6 +1,6 @@
 Cohort,Comparison,Outcome,N,N_Trt,N_Ctrl,Est,CI_Lo,CI_Hi,P,aOR
-Pooled 3-DB (MIMIC+eICU+SICdb),Hyper (20%/25%)+Diu vs Iso (4%/5%)+Diu,In-Hospital Mortality,2589,1005,1584,0.78,-2.23,3.79,0.61273,1.079
-Pooled 3-DB (MIMIC+eICU+SICdb),Hyper (20%/25%)+Diu vs Iso (4%/5%)+Diu,MAKE30,2589,1005,1584,5.87,1.78,9.96,0.00492,1.326
+Pooled 3-DB (MIMIC+eICU+SICdb),Hyper (20%/25%)+Diu vs Iso (4%/5%)+Diu,In-Hospital Mortality,2589,1005,1584,1.93,-1.13,4.99,0.21707,1.192
+Pooled 3-DB (MIMIC+eICU+SICdb),Hyper (20%/25%)+Diu vs Iso (4%/5%)+Diu,MAKE30,2589,1005,1584,6.48,2.21,10.74,0.00291,1.36
 Pooled 3-DB (MIMIC+eICU+SICdb),Hyper (20%/25%)+Diu vs Iso (4%/5%)+Diu,48h Net Fluid Balance (L),2589,1005,1584,0.44,0.02,0.86,0.04108,
 NWICU (2020-2022 EMAR),25% Albumin+Diu vs Diuretic Alone (EMAR),In-Hospital Mortality,3822,130,3692,18.29,5.38,31.2,0.00548,2.757
 NWICU (2020-2022 EMAR),25% Albumin+Diu vs Diuretic Alone (EMAR),MAKE30,3822,130,3692,30.07,17.91,42.24,0.0,3.778

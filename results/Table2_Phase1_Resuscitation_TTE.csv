@@ -23,15 +23,15 @@ eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),In-Hospital Mortality,392
 eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),MAKE30,3921,937,2984,5.9,2.48,9.32,0.00073,1.346
 eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Net Fluid Balance 24-72h (L),2641,658,1983,1.28,-0.1,2.67,0.06885,
 eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Delta Serum Albumin (g/dL),1355,421,934,0.13,0.04,0.21,0.00381,
-SICdb,Hyperoncotic (20%/25%) vs Crystalloid,In-Hospital Mortality,13676,283,13393,11.76,7.47,16.04,0.0,4.774
-SICdb,Hyperoncotic (20%/25%) vs Crystalloid,MAKE30,13676,283,13393,28.35,21.35,35.35,0.0,5.506
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,In-Hospital Mortality,13676,283,13393,16.86,11.68,22.04,0.0,3.861
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,MAKE30,13676,283,13393,30.42,23.45,37.38,0.0,5.051
 SICdb,Hyperoncotic (20%/25%) vs Crystalloid,Net Fluid Balance 24-72h (L),8451,254,8197,1.55,1.01,2.1,0.0,
 SICdb,Hyperoncotic (20%/25%) vs Crystalloid,Delta Serum Albumin (g/dL),59,15,44,0.78,0.37,1.18,0.00019,
-SICdb,Iso-oncotic (4%/5%) vs Crystalloid,In-Hospital Mortality,13431,38,13393,4.33,-5.99,14.66,0.41081,2.321
-SICdb,Iso-oncotic (4%/5%) vs Crystalloid,MAKE30,13431,38,13393,26.82,10.98,42.67,0.00091,5.238
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,In-Hospital Mortality,13431,38,13393,10.85,-1.22,22.91,0.07799,2.756
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,MAKE30,13431,38,13393,26.49,10.37,42.61,0.00128,4.37
 SICdb,Iso-oncotic (4%/5%) vs Crystalloid,Net Fluid Balance 24-72h (L),8229,32,8197,3.56,1.8,5.32,7e-05,
-SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),In-Hospital Mortality,321,283,38,-2.99,-21.42,15.45,0.75082,0.82
-SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),MAKE30,321,283,38,-20.34,-39.69,-1.0,0.03926,0.438
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),In-Hospital Mortality,321,283,38,-14.78,-37.95,8.39,0.21127,0.523
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),MAKE30,321,283,38,-19.68,-37.34,-2.01,0.02906,0.44
 SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Net Fluid Balance 24-72h (L),286,254,32,-2.5,-4.19,-0.81,0.00374,
 NWICU,Hyperoncotic (20%/25%) vs Crystalloid,In-Hospital Mortality,8508,396,8112,7.16,2.78,11.54,0.00135,1.697
 NWICU,Hyperoncotic (20%/25%) vs Crystalloid,MAKE30,8508,396,8112,13.86,8.77,18.95,0.0,2.105
