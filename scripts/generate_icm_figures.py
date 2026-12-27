@@ -349,10 +349,10 @@ def main():
             star = "*" if float(pv) < 0.05 else ""
             ax.text(hi + 0.3, y0 + dy, f"{est:+.2f}{star}", va="center", ha="left", fontsize=8.1, fontweight="bold", color=col)
     ax.set_yticks(ya); ax.set_yticklabels([x[2] for x in pa_specs], fontsize=8.7, fontweight="bold")
-    ax.set_xlim(min_lo_a, max_hi_a + 4.2); ax.set_ylim(-0.6, len(pa_specs) - 0.35)
+    ax.set_xlim(min_lo_a, max_hi_a + 7.5); ax.set_ylim(-0.6, len(pa_specs) - 0.35)
     ax.set_xlabel("Risk Difference (pp, 95% CI; 1,000 Cluster Bootstraps)")
     ax.set_title("a  Pooled & Strict Non-Overlapping Mediation", loc="left", pad=10)
-    ax.legend(loc="upper right", frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=7.9)
+    ax.legend(loc="center right", frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=7.9)
     ax.grid(axis="x", linestyle=":", alpha=0.45)
     ax.spines["top"].set_visible(False); ax.spines["right"].set_visible(False)
 
