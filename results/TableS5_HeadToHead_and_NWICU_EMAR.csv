@@ -1,0 +1,19 @@
+Cohort,Comparison,Total_Eligible_Trials,Analytic_Denominator_Trials,N_Trt,N_Ctrl,Outcome,Risk_or_Mean_Trt,Risk_or_Mean_Ctrl,Est,CI_Lo,CI_Hi,P_Value,aOR,Max_SMD_Weighted
+Pooled 3-DB (MIMIC-IV + eICU-CRD + SICdb),Hyperoncotic (20%/25%) + Diuretic vs Iso-oncotic (4%/5%) + Diuretic,28511,993,415,578,MAKE30 (SMART Persistent),14.94,16.24,-1.3,-6.09,3.5,0.59579,0.906,0.0046
+Pooled 3-DB (MIMIC-IV + eICU-CRD + SICdb),Hyperoncotic (20%/25%) + Diuretic vs Iso-oncotic (4%/5%) + Diuretic,28511,993,415,578,MAKE30 (Peak Creatinine),27.39,27.03,0.35,-5.73,6.44,0.90903,1.018,0.0046
+Pooled 3-DB (MIMIC-IV + eICU-CRD + SICdb),Hyperoncotic (20%/25%) + Diuretic vs Iso-oncotic (4%/5%) + Diuretic,28511,993,415,578,Inpatient 30-Day Mortality,10.29,11.03,-0.75,-4.69,3.19,0.71031,0.925,0.0046
+Pooled 3-DB (MIMIC-IV + eICU-CRD + SICdb),Hyperoncotic (20%/25%) + Diuretic vs Iso-oncotic (4%/5%) + Diuretic,28511,993,415,578,Incident New RRT (30d),4.46,4.94,-0.48,-3.61,2.65,0.76324,0.898,0.0046
+Pooled 3-DB (MIMIC-IV + eICU-CRD + SICdb),Hyperoncotic (20%/25%) + Diuretic vs Iso-oncotic (4%/5%) + Diuretic,28511,993,415,578,Persistent Renal Dysfunction (30d),4.89,7.05,-2.16,-5.56,1.24,0.21256,0.678,0.0046
+Pooled 3-DB (MIMIC-IV + eICU-CRD + SICdb),Hyperoncotic (20%/25%) + Diuretic vs Iso-oncotic (4%/5%) + Diuretic,28511,993,415,578,48h Post-Exposure Net Balance (L),-1.63,-1.84,0.22,-0.32,0.75,0.42876,,0.0046
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs Diuretic Alone (EMAR),4456,4417,64,4353,MAKE30 (SMART Persistent),40.26,24.14,16.12,2.61,29.64,0.01939,2.118,0.1299
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs Diuretic Alone (EMAR),4456,4417,64,4353,MAKE30 (Peak Creatinine),47.9,29.38,18.52,4.59,32.44,0.00914,2.21,0.1299
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs Diuretic Alone (EMAR),4456,4417,64,4353,Inpatient 30-Day Mortality,29.34,18.44,10.9,-1.2,23.0,0.07756,1.836,0.1299
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs Diuretic Alone (EMAR),4456,4417,64,4353,Incident New RRT (30d),17.25,8.05,9.2,-0.39,18.79,0.06009,2.382,0.1299
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs Diuretic Alone (EMAR),4456,4417,64,4353,Persistent Renal Dysfunction (30d),14.17,5.94,8.23,-1.82,18.27,0.10845,2.612,0.1299
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs Diuretic Alone (EMAR),4456,2026,45,1981,Delta Serum Albumin (g/dL),0.18,-0.07,0.25,0.12,0.38,0.00018,,0.1299
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs 5% Albumin + Diuretic (EMAR Head-to-Head),4456,103,64,39,MAKE30 (SMART Persistent),33.51,36.11,-2.59,-30.46,25.27,0.85528,0.892,0.3632
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs 5% Albumin + Diuretic (EMAR Head-to-Head),4456,103,64,39,MAKE30 (Peak Creatinine),44.09,45.32,-1.22,-30.62,28.17,0.93496,0.952,0.3632
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs 5% Albumin + Diuretic (EMAR Head-to-Head),4456,103,64,39,Inpatient 30-Day Mortality,27.75,28.27,-0.51,-24.7,23.68,0.96679,0.975,0.3632
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs 5% Albumin + Diuretic (EMAR Head-to-Head),4456,103,64,39,Incident New RRT (30d),14.68,7.84,6.84,-8.98,22.67,0.39668,2.023,0.3632
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs 5% Albumin + Diuretic (EMAR Head-to-Head),4456,103,64,39,Persistent Renal Dysfunction (30d),15.58,7.21,8.37,-8.71,25.46,0.33668,2.376,0.3632
+NWICU (2020–2022 Bar-Coded EMAR),25% Albumin + Diuretic vs 5% Albumin + Diuretic (EMAR Head-to-Head),4456,69,45,24,Delta Serum Albumin (g/dL),0.1,0.01,0.08,-0.14,0.3,0.46806,,0.3632

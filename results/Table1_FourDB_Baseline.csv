@@ -1,5 +1,5 @@
-Database,Patients,Age_Median_IQR,Male_pct,Sepsis_pct,Cirrhosis_pct,CKD_pct,Albumin_Base_Mean_SD,Hypoalb_lt3_pct,Phase1_Hyper_n,Phase1_Iso_n,Phase2_SeqTTE_Trials,Phase2_HyperCoAdmin_n,Mort_Hosp_pct,MAKE30_pct
-MIMIC-IV,49705,66.0 (54.0–76.0),56.9,15.7,8.1,15.5,3.28 ± 0.71,32.7,1171,5729,12089,681,10.4,16.5
-eICU-CRD,90672,66.0 (54.0–77.0),54.3,18.4,1.5,6.0,3.17 ± 0.74,37.2,937,2984,11835,262,9.4,14.7
-SICdb,14378,70.0 (60.0–75.0),63.0,4.4,0.2,0.1,3.87 ± 0.84,16.0,283,38,2978,62,8.0,13.7
-NWICU,16743,65.0 (53.0–75.0),56.7,10.1,2.2,4.1,3.44 ± 0.70,23.5,396,1468,3991,130,11.0,17.2
+Database,Patients,LOS_ge_24h_pct,Age_Median_IQR,Male_pct,Sepsis_pct,Cirrhosis_pct,CKD_pct,CHF_pct,Cr_Ref_Median_IQR,Albumin_Base_Mean_SD,Albumin_Measured_pct,Hypoalb_lt3_pct,Vaso_0_24_pct,MV_0_24_pct,Phase1_Eligible_n,Phase1_Hyper_n,Phase1_Iso_n,Phase1_Cryst_n,Phase2_SeqTTE_Trials,Phase2_Unique_Patients,Phase2_HyperCoAdmin_n,Phase2_IsoCoAdmin_n,Mort_ICU_pct,Mort_Hosp_pct,Mort_Hosp_Missing_n,Mort_Inpat_30d_pct,Mort_Reg_30d_pct,Repeat_Cr_Avail_pct,New_RRT_30d_pct,Persistent_RD_30d_pct,Peak_AKI_Stage23_30d_pct,MAKE30_SMART_pct,MAKE30_Peak_pct
+MIMIC-IV,63119,79.4,65.0 (53.0–76.0),56.1,14.5,7.7,15.1,22.0,0.80 (0.70–1.10),3.42 ± 0.74,51.0,26.8,25.8,35.3,42268,1078,5935,35255,12907,9661,234,471,7.4,10.7,0,10.1,13.5,98.6,2.1,3.6,10.9,12.8,18.0
+eICU-CRD,127009,71.3,65.0 (53.0–77.0),54.0,15.6,2.9,9.7,15.4,0.90 (0.70–1.24),3.11 ± 0.74,69.3,40.0,14.8,29.9,54989,869,3728,50392,12495,10342,139,104,5.8,9.4,1111,9.2,,94.4,2.4,2.3,6.9,11.9,15.0
+SICdb,20467,70.3,70.0 (55.0–75.0),61.9,3.7,0.3,0.2,0.6,0.84 (0.70–1.10),3.91 ± 0.78,7.5,13.3,49.9,11.2,14029,253,27,13749,3109,2364,42,3,3.3,7.2,31,6.2,7.5,99.2,3.4,1.9,6.6,9.2,12.1
+NWICU,22321,75.0,65.0 (53.0–76.0),56.1,9.3,2.1,3.9,8.6,0.90 (0.70–1.22),3.36 ± 0.71,78.1,27.1,18.2,15.9,10534,328,1489,8717,4456,3117,64,39,7.7,10.8,0,10.2,12.7,97.0,4.5,2.8,10.0,13.5,17.6

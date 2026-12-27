@@ -1,0 +1,91 @@
+Database,Comparison,Sensitivity_Model,Outcome,N,N_Trt,Est_pp,CI_Lo,CI_Hi,P_Value,Max_SMD
+MIMIC-IV,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,36333,1078,7.74,4.82,10.67,0.0,0.6246
+MIMIC-IV,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),36333,1078,10.8,7.59,14.01,0.0,0.6246
+MIMIC-IV,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,36202,947,4.83,2.13,7.52,0.00044,0.0132
+MIMIC-IV,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),36202,947,5.68,2.85,8.51,8e-05,0.0132
+MIMIC-IV,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,30203,936,5.28,2.61,7.95,0.00011,0.007
+MIMIC-IV,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),30203,936,6.37,3.46,9.27,2e-05,0.007
+MIMIC-IV,Hyperoncotic (20%/25%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),34945,1060,5.72,3.02,8.42,3e-05,0.0085
+MIMIC-IV,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,41190,5935,-0.16,-1.63,1.3,0.82787,0.2795
+MIMIC-IV,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),41190,5935,2.64,1.03,4.25,0.00128,0.2795
+MIMIC-IV,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,41047,5792,-6.78,-7.64,-5.93,0.0,0.0038
+MIMIC-IV,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),41047,5792,-5.45,-6.38,-4.51,0.0,0.0038
+MIMIC-IV,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,34959,5692,-5.86,-6.67,-5.05,0.0,0.0026
+MIMIC-IV,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),34959,5692,-4.56,-5.58,-3.55,0.0,0.0026
+MIMIC-IV,Iso-oncotic (4%/5%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),39801,5916,-4.38,-5.32,-3.43,0.0,0.0028
+MIMIC-IV,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,7013,1078,6.57,3.92,9.21,0.0,0.118
+MIMIC-IV,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),7013,1078,7.24,3.86,10.61,3e-05,0.118
+MIMIC-IV,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,6739,947,6.64,3.47,9.8,4e-05,0.0012
+MIMIC-IV,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),6739,947,5.71,2.3,9.12,0.00104,0.0012
+MIMIC-IV,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,6628,936,5.58,2.56,8.6,0.0003,0.001
+MIMIC-IV,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),6628,936,5.38,1.92,8.85,0.00234,0.001
+MIMIC-IV,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),6976,1060,4.4,1.14,7.65,0.00814,0.001
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,51261,869,10.71,8.15,13.27,0.0,0.589
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),51261,869,18.01,14.94,21.08,0.0,0.589
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,51146,754,1.82,-0.97,4.6,0.20093,0.0469
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),51146,754,6.48,3.22,9.74,0.0001,0.0469
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,40360,684,0.41,-2.28,3.1,0.76625,0.0265
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),40360,684,2.95,-0.15,6.05,0.06187,0.0265
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),45999,816,5.89,2.91,8.87,0.00011,0.0262
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,eICU Confirmed Bedside Infusion/Flowsheet Only,Inpatient 30-Day Mortality,50637,245,7.11,2.18,12.04,0.00469,0.2877
+eICU-CRD,Hyperoncotic (20%/25%) vs Crystalloid,eICU Confirmed Bedside Infusion/Flowsheet Only,MAKE30 (SMART Persistent),50637,245,7.77,2.71,12.83,0.00263,0.2877
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,54120,3728,0.25,-0.96,1.46,0.68405,0.2448
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),54120,3728,3.08,1.61,4.55,4e-05,0.2448
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,53974,3582,-6.06,-7.22,-4.89,0.0,0.0003
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),53974,3582,-4.34,-5.61,-3.08,0.0,0.0003
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,42804,3128,-5.38,-6.61,-4.15,0.0,0.0003
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),42804,3128,-3.6,-4.94,-2.26,0.0,0.0003
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),48750,3567,-3.16,-4.37,-1.94,0.0,0.0003
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,eICU Confirmed Bedside Infusion/Flowsheet Only,Inpatient 30-Day Mortality,51680,1288,-7.84,-9.33,-6.35,0.0,0.0443
+eICU-CRD,Iso-oncotic (4%/5%) vs Crystalloid,eICU Confirmed Bedside Infusion/Flowsheet Only,MAKE30 (SMART Persistent),51680,1288,-7.94,-9.49,-6.38,0.0,0.0443
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,4597,869,4.26,1.2,7.32,0.00641,0.0612
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),4597,869,6.05,2.61,9.5,0.00057,0.0612
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,4336,754,4.91,1.74,8.08,0.00237,0.0009
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),4336,754,6.4,3.0,9.81,0.00023,0.0009
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,3812,684,3.28,0.31,6.25,0.03023,0.0006
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),3812,684,3.25,-0.12,6.63,0.05867,0.0006
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),4383,816,4.85,1.52,8.17,0.00428,0.0007
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),eICU Confirmed Bedside Infusion/Flowsheet Only,Inpatient 30-Day Mortality,1533,245,6.34,1.05,11.63,0.01883,0.0016
+eICU-CRD,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),eICU Confirmed Bedside Infusion/Flowsheet Only,MAKE30 (SMART Persistent),1533,245,5.23,-0.45,10.92,0.07127,0.0016
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,14002,253,16.26,10.73,21.78,0.0,0.8913
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),14002,253,26.12,19.62,32.61,0.0,0.8913
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,14001,252,1.98,-3.42,7.38,0.4727,0.1185
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),14001,252,7.64,1.67,13.6,0.01214,0.1185
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,10624,213,2.66,-3.13,8.46,0.36751,0.0787
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),10624,213,5.25,-1.23,11.74,0.11254,0.0787
+SICdb,Hyperoncotic (20%/25%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),13133,250,7.7,1.6,13.8,0.01341,0.0947
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,13776,27,9.1,-4.87,23.07,0.20162,1.0582
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),13776,27,17.62,0.6,34.64,0.04243,1.0582
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,13775,26,4.51,-7.48,16.5,0.46092,0.6188
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),13775,26,12.94,-2.43,28.31,0.09892,0.6188
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,10438,27,2.12,-8.63,12.86,0.69958,0.5119
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),10438,27,9.77,-4.58,24.12,0.18203,0.5119
+SICdb,Iso-oncotic (4%/5%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),12910,27,11.72,-3.15,26.6,0.12237,0.5915
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,280,253,6.57,-16.55,29.68,0.57756,0.31
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),280,253,2.93,-19.57,25.42,0.79862,0.31
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,278,252,3.03,-9.65,15.71,0.63964,0.106
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),278,252,1.51,-13.45,16.46,0.84362,0.106
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,240,213,1.21,-12.02,14.44,0.85746,0.1056
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),240,213,-3.11,-17.38,11.16,0.66928,0.1056
+SICdb,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),277,250,2.03,-13.11,17.17,0.79285,0.1034
+NWICU,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,9045,328,10.91,5.19,16.64,0.00019,0.5361
+NWICU,Hyperoncotic (20%/25%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),9045,328,13.96,7.97,19.96,0.0,0.5361
+NWICU,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,9021,304,7.9,2.61,13.19,0.00341,0.0181
+NWICU,Hyperoncotic (20%/25%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),9021,304,7.06,1.4,12.71,0.01454,0.0181
+NWICU,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,7020,271,7.74,1.9,13.58,0.00935,0.0107
+NWICU,Hyperoncotic (20%/25%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),7020,271,9.75,3.66,15.84,0.00171,0.0107
+NWICU,Hyperoncotic (20%/25%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),8622,316,8.49,2.97,14.02,0.0026,0.0152
+NWICU,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,10206,1489,-2.17,-3.99,-0.35,0.01945,0.1219
+NWICU,Iso-oncotic (4%/5%) vs Crystalloid,"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),10206,1489,-2.53,-4.46,-0.61,0.00996,0.1219
+NWICU,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,10147,1430,-6.53,-8.35,-4.72,0.0,0.0005
+NWICU,Iso-oncotic (4%/5%) vs Crystalloid,Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),10147,1430,-7.06,-8.94,-5.19,0.0,0.0005
+NWICU,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,8003,1254,-7.06,-9.07,-5.06,0.0,0.0007
+NWICU,Iso-oncotic (4%/5%) vs Crystalloid,"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),8003,1254,-6.97,-9.09,-4.85,0.0,0.0007
+NWICU,Iso-oncotic (4%/5%) vs Crystalloid,Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),9775,1469,-6.68,-8.63,-4.72,0.0,0.0005
+NWICU,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",Inpatient 30-Day Mortality,1817,328,13.76,6.7,20.83,0.00014,0.2072
+NWICU,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Stabilized IPTW (1st–99th pct truncated, ATE)",MAKE30 (SMART Persistent),1817,328,15.89,8.76,23.03,1e-05,0.2072
+NWICU,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),Inpatient 30-Day Mortality,1734,304,7.78,1.43,14.12,0.01637,0.0036
+NWICU,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Pure Single-Concentration (No 0–24h Switching),MAKE30 (SMART Persistent),1734,304,8.53,2.14,14.91,0.00889,0.0036
+NWICU,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",Inpatient 30-Day Mortality,1525,271,9.41,3.23,15.58,0.00282,0.0031
+NWICU,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),"Fixed 24-h Landmark TTE (T0 = 24 h, Outcomes >24 h)",MAKE30 (SMART Persistent),1525,271,11.41,5.15,17.68,0.00036,0.0031
+NWICU,Hyperoncotic (20%/25%) vs Iso-oncotic (4%/5%),Complete-Case Repeat Creatinine Available,MAKE30 (SMART Persistent),1785,316,9.19,2.98,15.39,0.0037,0.0029

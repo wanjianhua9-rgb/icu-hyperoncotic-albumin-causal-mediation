@@ -1,11 +1,17 @@
-# Concentration-Specific Effects and Causal Mediation of Hyperoncotic Albumin in Critically Ill Adults
+# 危重症早期液体复苏与袢利尿剂去复苏阶段高渗（20%/25%）对比等渗（4%/5%）白蛋白研究
 
-本仓库包含投稿 *Critical Care* 论文的完整可复现代码、汇总结果表（去标识化聚合统计，不含患者个体原始数据）以及顶刊新罗马大字号矢量图与图形摘要。
+> 面向 ***Intensive Care Medicine* (ICM)** 投稿规范的四大数据库时间零点对齐目标试验模拟（TTE）与无时间重叠纵向因果中介分析全流程开源可复现仓库。
 
-## 研究简介
-N = 171,498 admissions across MIMIC-IV, eICU-CRD, SICdb, and NWICU EMAR. Phase 1 early resuscitation TTE (N = 118,737) and Phase 2 sequential target-trial mediation (25,318 trials) decomposing MAKE30 harm (+8.33 pp; IDE +7.70 pp [92.5%]).
+## 核心方法学特征
+- **四大美欧重症队列（`N = 232,916` 例首次入 ICU 成年患者，无入组后住院时长筛选）**：MIMIC-IV v3.1（`63,119`）、eICU-CRD v2.0（`127,009`）、欧洲 SICdb v1.0.8（`20,467`）及条码给药 NWICU EMAR v0.1.0（`22,321`）。
+- **第一阶段（`N = 121,820`）**：活性对照新用户早期复苏目标试验（处方时间分布匹配 PTDM，剔除仅用升压药无补液者，14 项协变量严格限定 `<= T0`），主分析采用重叠加权（ATO），并附稳定 IPTW、纯单一浓度、固定 24 h 地标、完整复测肌酐及 eICU 床旁实测输注敏感性验证。
+- **第二阶段（`32,967` 例次利尿剂事件锚定序贯试验）**：以首剂袢利尿剂精确时刻 `t_diu` 为锚点，伴随暴露窗口 `[t_diu - 4 h, T1 = t_diu + 2 h]`，构建严格无重叠的 24 h 与 48 h AGReMA 地标中介分析，完整拆解 SMART 持续性 MAKE30、峰值肌酐 MAKE30 及各独立组分（院内 30 天死亡、新发 RRT、持续性肾功能障碍），全部区间基于 **1,000 次患者聚类自助法**重抽样，并报告亚组交互 `P_interaction` 与 BH-FDR `q` 值。
 
-## 目录说明
-- `scripts/`：多中心数据库提取、因果推断/建模及顶刊图表生成脚本（已全部去本地绝对路径，通过环境变量 `ICU_DATA_ROOT` 便携配置）。
-- `results/`：论文正文与补充材料汇总结果表（CSV/JSON）。
-- `figures/`：全部 300 DPI Times New Roman 顶刊矢量 PDF 图表及 16:9 插画版图形摘要（JPG/PDF）。
+## 一键复现
+```bash
+pip install -r requirements.txt
+# 从脱敏汇总结果表直接重生成全部 ICM 三线表与矢量图：
+bash run_all.sh
+# 若本地已挂载 PhysioNet 四大原始数据库，执行端到端原始提取 + 1,000 次自助法重算：
+bash run_all.sh --full
+```

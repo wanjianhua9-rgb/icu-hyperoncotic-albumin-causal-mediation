@@ -1,0 +1,34 @@
+Phase,Covariate,SMD_Across_Treatment_A,SMD_Across_Instrument_Z_HighVsLow
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),age,0.0783,0.0343
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),sex_male,0.0291,0.0237
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),sepsis,0.3897,0.0359
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),cirrhosis_liver,0.5877,0.0572
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),ckd,0.1752,0.0196
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),chf,0.2221,0.0122
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),alb_pre,0.7428,0.1108
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),cr_pre,0.5474,0.0073
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),lac_pre,0.3086,0.0174
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),vaso_pre,0.5187,0.1015
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),mv_pre,0.3712,0.0053
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),prior_in_L,0.2465,0.3437
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),t0_h,0.0734,0.0468
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),severity_score,0.5499,0.0154
+Phase 1 (0–24h Hyperoncotic vs Crystalloid),new_rrt_30d,0.4548,0.0693
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),age,0.2175,0.0471
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),sex_male,0.0633,0.0515
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),sepsis,0.154,0.1071
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),cirrhosis_liver,0.2965,0.1226
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),ckd,0.0281,0.0386
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),chf,0.1806,0.0517
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),alb_pre,0.4714,0.1877
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),cr_pre,0.1874,0.0275
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),lac_pre,0.2286,0.0201
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),vaso_0_24,0.3573,0.1077
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),vaso_lm,0.468,0.0438
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),mv_pre,0.4978,0.1783
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),prior_net_L,0.8142,0.7074
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),pre12_uo_L,0.6122,0.3723
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),t_diu_h,0.2097,0.0099
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),lm,0.2511,0.0045
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),alb_hyper_0_24,0.5854,0.3424
+Phase 2 (De-Resuscitation Hyperoncotic+Diu vs Diu Alone),new_rrt_30d,0.1498,0.0662

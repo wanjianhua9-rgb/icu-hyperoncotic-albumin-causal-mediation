@@ -1,0 +1,111 @@
+{
+  "strobe": {
+    "MIMIC-IV": {
+      "raw_icu_stays": 94458,
+      "adult_first_stays": 65317,
+      "excl_esrd": 1936,
+      "excl_pre_icu_rrt": 4,
+      "excl_no_baseline_cr": 258,
+      "base_analytic_n": 63119,
+      "p1_excl_vaso_only_no_fluid": 1212,
+      "p1_excl_no_resusc_fluid_0_24": 16312,
+      "p1_excl_prior_event_at_t0": 2360,
+      "p1_excl_no_pre_t0_cr": 967,
+      "p1_eligible_n": 42268,
+      "p2_total_trials": 12907,
+      "p2_unique_patients": 9661,
+      "p2_hyper_coadmin_trials": 234,
+      "p2_iso_coadmin_trials": 471
+    },
+    "eICU-CRD": {
+      "raw_icu_stays": 200859,
+      "adult_first_stays": 137067,
+      "excl_esrd": 4774,
+      "excl_pre_icu_rrt": 304,
+      "excl_no_baseline_cr": 4980,
+      "base_analytic_n": 127009,
+      "p1_excl_vaso_only_no_fluid": 5338,
+      "p1_excl_no_resusc_fluid_0_24": 56045,
+      "p1_excl_prior_event_at_t0": 3700,
+      "p1_excl_no_pre_t0_cr": 6937,
+      "p1_eligible_n": 54989,
+      "p2_total_trials": 12495,
+      "p2_unique_patients": 10342,
+      "p2_hyper_coadmin_trials": 139,
+      "p2_iso_coadmin_trials": 104
+    },
+    "SICdb": {
+      "raw_icu_stays": 27350,
+      "adult_first_stays": 21435,
+      "excl_esrd": 0,
+      "excl_pre_icu_rrt": 10,
+      "excl_no_baseline_cr": 958,
+      "base_analytic_n": 20467,
+      "p1_excl_vaso_only_no_fluid": 45,
+      "p1_excl_no_resusc_fluid_0_24": 1350,
+      "p1_excl_prior_event_at_t0": 1082,
+      "p1_excl_no_pre_t0_cr": 3961,
+      "p1_eligible_n": 14029,
+      "p2_total_trials": 3109,
+      "p2_unique_patients": 2364,
+      "p2_hyper_coadmin_trials": 42,
+      "p2_iso_coadmin_trials": 3
+    },
+    "NWICU": {
+      "raw_icu_stays": 28612,
+      "adult_first_stays": 23174,
+      "excl_esrd": 598,
+      "excl_pre_icu_rrt": 2,
+      "excl_no_baseline_cr": 253,
+      "base_analytic_n": 22321,
+      "p1_excl_vaso_only_no_fluid": 608,
+      "p1_excl_no_resusc_fluid_0_24": 9315,
+      "p1_excl_prior_event_at_t0": 719,
+      "p1_excl_no_pre_t0_cr": 1145,
+      "p1_eligible_n": 10534,
+      "p2_total_trials": 4456,
+      "p2_unique_patients": 3117,
+      "p2_hyper_coadmin_trials": 64,
+      "p2_iso_coadmin_trials": 39
+    }
+  },
+  "heterogeneity_phase2_make30": {
+    "TE": {
+      "Q": 6.67,
+      "P_het": 0.0356,
+      "I2_pct": 70.0
+    },
+    "IDE": {
+      "Q": 4.22,
+      "P_het": 0.121,
+      "I2_pct": 52.6
+    }
+  },
+  "phase2_ato_verification": {
+    "ESS_Trt": 411.5,
+    "ESS_Ctrl": 6170.6,
+    "Max_SMD_Raw": 0.7059,
+    "Max_SMD_ATO": 0.0822,
+    "MAKE30_SMART": {
+      "Est": 3.33,
+      "CI_Lo": -0.36,
+      "CI_Hi": 7.02,
+      "P_Value": 0.07672,
+      "aOR": 1.223,
+      "E_Value": 1.62
+    },
+    "Mort_Inpat_30d": {
+      "Est": 2.87,
+      "CI_Lo": -0.55,
+      "CI_Hi": 6.3,
+      "P_Value": 0.1003,
+      "aOR": 1.24
+    },
+    "M48_Net_Balance_L": {
+      "Est": 0.25,
+      "CI_Lo": -0.14,
+      "CI_Hi": 0.63,
+      "P_Value": 0.21242
+    }
+  }
+}
