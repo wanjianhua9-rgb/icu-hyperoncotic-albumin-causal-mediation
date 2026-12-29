@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "Hyperoncotic (20%/25%) Versus Iso-Oncotic (4%/5%) Albumin Across Early Resuscitation and Loop-Diuretic De-Resuscitation in Critical Illness: A Four-Database Target Trial Emulation and Non-Overlapping Causal Mediation Study"
+abstract: "Reproducible four-database extraction (MIMIC-IV v3.1, eICU-CRD v2.0, SICdb v1.0.8, NWICU 0.1.0 EMAR), overlap-weighted active-comparator target trial emulation of 20%/25% versus 4%/5% albumin and crystalloids, and non-overlapping AGReMA interventional causal mediation of loop-diuretic de-resuscitation with 1,000-replicate patient-cluster bootstrap."
+type: software
+version: 2.0.0
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/wanjianhua9-rgb/icu-hyperoncotic-albumin-causal-mediation"
+keywords:
+  - hyperoncotic albumin
+  - iso-oncotic albumin
+  - target trial emulation
+  - causal mediation analysis
+  - overlap weighting
+  - MAKE30
+  - loop diuretics
+  - de-resuscitation
+  - MIMIC-IV
+  - eICU-CRD
+  - SICdb
+  - NWICU
+authors:
+  - family-names: "Chen"
+    given-names: "Qiaofeng"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Chen"
+    given-names: "Yiji"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Ke"
+    given-names: "Huajing"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Xie"
+    given-names: "Yingqing"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Jin"
+    given-names: "Jiabao"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Xiong"
+    given-names: "Shixuan"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Xia"
+    given-names: "Liang"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Wan"
+    given-names: "Jianhua"
+    affiliation: "Intensive Care Unit of Gastroenterology, Department of Gastroenterology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+    email: "ndyfy07545@ncu.edu.cn"
+    corresponding: true

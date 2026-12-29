@@ -10,8 +10,10 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 PROJECT_ROOT = REPO_ROOT.parent
 
-DEFAULT_VOLUME_DB = Path("/Volumes/万剑华硬盘/数据库")
-ICU_DATA_ROOT = Path(os.environ.get("ICU_DATA_ROOT", str(DEFAULT_VOLUME_DB)))
+# Credentialled PhysioNet databases: point ICU_DATA_ROOT (or each per-database
+# variable) at your own local mirror. Nothing machine-specific is hard-coded.
+DATA_ROOT = Path(os.environ.get("ICU_DATA_ROOT", REPO_ROOT / "data"))
+ICU_DATA_ROOT = DATA_ROOT
 
 MIMIC_HOSP = Path(os.environ.get(
     "MIMIC_HOSP_DIR",
@@ -38,6 +40,11 @@ NW_ICU = Path(os.environ.get(
     str(ICU_DATA_ROOT / "northwestern-icu-nwicu-database-0.1.0/data/nw_icu")
 ))
 
-DATA_ICM_DIR = Path(os.environ.get("D8_DATA_DIR", str(PROJECT_ROOT / "data_icm")))
-RESULTS_DIR = REPO_ROOT / "results"
-FIGURES_DIR = REPO_ROOT / "figures"
+# Patient-level 4-database extracts (git-ignored, never redistributed)
+DERIVED_DIR = Path(os.environ.get("D8_DATA_DIR", REPO_ROOT / "derived"))
+DATA_ICM_DIR = DERIVED_DIR
+# Aggregate tables and figure outputs
+RESULTS_DIR = Path(os.environ.get("RESULTS_DIR", REPO_ROOT / "results"))
+FIGURES_DIR = Path(os.environ.get("FIGURES_DIR", REPO_ROOT / "figures"))
+for _d in (DERIVED_DIR, RESULTS_DIR, FIGURES_DIR):
+    _d.mkdir(parents=True, exist_ok=True)

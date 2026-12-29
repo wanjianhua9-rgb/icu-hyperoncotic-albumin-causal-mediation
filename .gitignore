@@ -1,6 +1,7 @@
 # Raw & derived patient-level ICU data (never commit PhysioNet restricted data)
 data/
 derived/
+data_icm/
 *.parquet
 *.feather
 *.csv.gz
@@ -17,3 +18,7 @@ __pycache__/
 venv/
 .env
 *.log
+
+# Local path configuration & build scratch
+config/paths.env
+build/

@@ -13,12 +13,9 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import pandas as pd
 
-from _paths import DATA_ICM_DIR, RESULTS_DIR, PROJECT_ROOT
+from _paths import DATA_ICM_DIR, RESULTS_DIR
 
-SUB_ICM_DIR = PROJECT_ROOT / "ICM_Submission_Final"
-SUB_TABLES_DIR = SUB_ICM_DIR / "Tables_CSV"
 os.makedirs(RESULTS_DIR, exist_ok=True)
-os.makedirs(SUB_TABLES_DIR, exist_ok=True)
 
 N_BOOT_MAIN = 1000
 N_BOOT_SENS = 500
@@ -787,7 +784,7 @@ def main():
             "MAKE30_SMART_pct": round(b["make30_smart"].mean() * 100, 1),
             "MAKE30_Peak_pct": round(b["make30_peak"].mean() * 100, 1),
         })
-    pd.DataFrame(t1_rows).to_csv(SUB_TABLES_DIR / "Table1_FourDB_Baseline.csv", index=False)
+    pd.DataFrame(t1_rows).to_csv(RESULTS_DIR / "Table1_FourDB_Baseline.csv", index=False)
 
     # 2. PHASE 1 (4 parallel worker processes — 1 per database!)
     print("[2/6] Running Phase 1 in parallel across 4 databases...", flush=True)
@@ -797,9 +794,9 @@ def main():
             t2_rows.extend(r2)
             ts2_rows.extend(rs2)
             ts3_rows.extend(rs3)
-    pd.DataFrame(t2_rows).to_csv(SUB_TABLES_DIR / "Table2_Phase1_Resuscitation_TTE.csv", index=False)
-    pd.DataFrame(ts2_rows).to_csv(SUB_TABLES_DIR / "TableS2_Phase1_Sensitivity_Suite.csv", index=False)
-    pd.DataFrame(ts3_rows).to_csv(SUB_TABLES_DIR / "TableS3_Phase1_PerDB_Balance_and_ESS.csv", index=False)
+    pd.DataFrame(t2_rows).to_csv(RESULTS_DIR / "Table2_Phase1_Resuscitation_TTE.csv", index=False)
+    pd.DataFrame(ts2_rows).to_csv(RESULTS_DIR / "TableS2_Phase1_Sensitivity_Suite.csv", index=False)
+    pd.DataFrame(ts3_rows).to_csv(RESULTS_DIR / "TableS3_Phase1_PerDB_Balance_and_ESS.csv", index=False)
     print(f"  Phase 1 complete at {time.time()-t0:.1f}s", flush=True)
 
     # 3. PHASE 2 INTERVENTIONAL MEDIATION
@@ -847,7 +844,7 @@ def main():
 
     q_te, phet_te, i2_te = cochran_q_i2(db_te_make, db_se_make)
     q_ide, phet_ide, i2_ide = cochran_q_i2(db_ide_make, db_idese_make)
-    pd.DataFrame(t3_rows).to_csv(SUB_TABLES_DIR / "Table3_Phase2_Causal_Mediation.csv", index=False)
+    pd.DataFrame(t3_rows).to_csv(RESULTS_DIR / "Table3_Phase2_Causal_Mediation.csv", index=False)
 
     # ESM Table S4: Individual MAKE30 Components & Sensitivities
     ts4_rows = []
@@ -876,7 +873,7 @@ def main():
     if r_p2_12h:
         ts4_rows.append({"Analysis": "Sensitivity: Broader +/-12h Co-Administration Window", "Endpoint": "MAKE30 (SMART Persistent)", **r_p2_12h})
 
-    pd.DataFrame(ts4_rows).to_csv(SUB_TABLES_DIR / "TableS4_Phase2_Components_and_Sensitivities.csv", index=False)
+    pd.DataFrame(ts4_rows).to_csv(RESULTS_DIR / "TableS4_Phase2_Components_and_Sensitivities.csv", index=False)
     print(f"  Phase 2 primary & component mediation complete at {time.time()-t0:.1f}s", flush=True)
 
     # 4. SUBGROUP HETEROGENEITY + P_interaction + BH-FDR q
@@ -936,7 +933,7 @@ def main():
                     "P_Interaction": round(p_int, 4) if (idx_s == 0 and not np.isnan(p_int)) else np.nan,
                     "FDR_q_Interaction": round(q_val, 4) if (idx_s == 0 and not np.isnan(p_int)) else np.nan,
                 })
-    pd.DataFrame(t4_rows).to_csv(SUB_TABLES_DIR / "Table4_Mediation_Subgroups.csv", index=False)
+    pd.DataFrame(t4_rows).to_csv(RESULTS_DIR / "Table4_Mediation_Subgroups.csv", index=False)
 
     # 5. HEAD-TO-HEAD & NWICU EMAR
     print("[5/6] Running Head-to-Head & NWICU EMAR...", flush=True)
@@ -995,7 +992,7 @@ def main():
                     "Est": r["Est"], "CI_Lo": r["CI_Lo"], "CI_Hi": r["CI_Hi"], "P_Value": r["P_Value"],
                     "aOR": r["aOR"], "Max_SMD_Weighted": r["Max_SMD_Weighted"],
                 })
-    pd.DataFrame(ts5_rows).to_csv(SUB_TABLES_DIR / "TableS5_HeadToHead_and_NWICU_EMAR.csv", index=False)
+    pd.DataFrame(ts5_rows).to_csv(RESULTS_DIR / "TableS5_HeadToHead_and_NWICU_EMAR.csv", index=False)
 
     # 6. GUARDRAILS, IV & PHASE 2 ATO BALANCE
     print("[6/6] Running True Pre-Diuretic KDIGO-0 Non-Oliguric Guardrails & eICU IV Diagnostics...", flush=True)
@@ -1066,7 +1063,7 @@ def main():
                 for b_rec in riv["IV_Balance"]:
                     iv_bal_records.append({"Phase": ph_lbl, **b_rec})
 
-    pd.DataFrame(ts6_rows).to_csv(SUB_TABLES_DIR / "TableS6_Guardrails_and_IV_Triangulation.csv", index=False)
+    pd.DataFrame(ts6_rows).to_csv(RESULTS_DIR / "TableS6_Guardrails_and_IV_Triangulation.csv", index=False)
 
     p2_ato_diag, p2_ato_res = run_multi_outcome_weighted(
         p2_pool, p2_pool["A"].to_numpy(),
@@ -1077,8 +1074,8 @@ def main():
         {"Covariate": ck, "SMD_Unweighted": rv, "SMD_Overlap_Weighted": p2_ato_diag["SMDs_Weighted"][ck]}
         for ck, rv in p2_ato_diag["SMDs_Raw"].items()
     ]
-    pd.DataFrame(ts7_bal_rows).sort_values("SMD_Unweighted", ascending=False).to_csv(SUB_TABLES_DIR / "TableS7_Phase2_Covariate_Balance.csv", index=False)
-    pd.DataFrame(iv_bal_records).to_csv(SUB_TABLES_DIR / "TableS8_IV_Instrument_Balance_Diagnostics.csv", index=False)
+    pd.DataFrame(ts7_bal_rows).sort_values("SMD_Unweighted", ascending=False).to_csv(RESULTS_DIR / "TableS7_Phase2_Covariate_Balance.csv", index=False)
+    pd.DataFrame(iv_bal_records).to_csv(RESULTS_DIR / "TableS8_IV_Instrument_Balance_Diagnostics.csv", index=False)
 
     master_summary = {
         "strobe": strobe,
@@ -1096,12 +1093,8 @@ def main():
             "M48_Net_Balance_L": {k: p2_ato_res["M48_net_L"][k] for k in ("Est", "CI_Lo", "CI_Hi", "P_Value")},
         },
     }
-    with open(SUB_TABLES_DIR / "master_icm_summary.json", "w") as f:
+    with open(RESULTS_DIR / "master_icm_summary.json", "w") as f:
         json.dump(master_summary, f, indent=2)
-
-    for fn in os.listdir(SUB_TABLES_DIR):
-        if fn.endswith((".csv", ".json")) and not fn.startswith("._"):
-            shutil.copy2(SUB_TABLES_DIR / fn, RESULTS_DIR / fn)
 
     print(f"=== ALL ICM CAUSAL ANALYSES & 1,000-REP BOOTSTRAPS COMPLETED in {time.time()-t0:.1f}s ===", flush=True)
 

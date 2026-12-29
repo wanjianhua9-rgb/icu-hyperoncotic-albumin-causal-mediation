@@ -2,7 +2,7 @@
 """
 ICM (Intensive Care Medicine / Springer Nature) Unified Publication-Grade Figure Suite
 Generates 5 Main Figures (Fig 1–5) and 3 Electronic Supplementary Material Figures (Fig S1–S3)
-from the single-source-of-truth CSV/JSON results in ICM_Submission_Final/Tables_CSV/.
+from the single-source-of-truth aggregate CSV/JSON results in results/.
 
 Every panel matches in-text citations and Figure Legends 1-to-1 (Issues 7 & 12 resolved).
 """
@@ -16,12 +16,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 
-from _paths import PROJECT_ROOT, FIGURES_DIR, RESULTS_DIR
+from _paths import FIGURES_DIR, RESULTS_DIR
 
-SUB_ICM_DIR = PROJECT_ROOT / "ICM_Submission_Final"
-TDIR = (SUB_ICM_DIR / "Tables_CSV") if (SUB_ICM_DIR / "Tables_CSV").exists() else RESULTS_DIR
-FDIR = SUB_ICM_DIR / "Figures"
-os.makedirs(FDIR, exist_ok=True)
+TDIR = RESULTS_DIR
+FDIR = FIGURES_DIR
 os.makedirs(FIGURES_DIR, exist_ok=True)
 
 plt.rcParams.update({
@@ -64,8 +62,6 @@ def save_icm_fig(fig, stem):
     png_p = FDIR / f"{stem}.png"
     fig.savefig(pdf_p, dpi=350, bbox_inches="tight", facecolor="white")
     fig.savefig(png_p, dpi=350, bbox_inches="tight", facecolor="white")
-    shutil.copy2(pdf_p, FIGURES_DIR / f"{stem}.pdf")
-    shutil.copy2(png_p, FIGURES_DIR / f"{stem}.png")
     plt.close(fig)
     print(f"  [Saved] {stem}.pdf & .png", flush=True)
 
