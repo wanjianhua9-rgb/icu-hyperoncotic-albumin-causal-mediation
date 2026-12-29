@@ -61,6 +61,8 @@ bash run_all.sh --full          # 抽取 -> 建模 -> 图件
 
 患者级产物写入 `D8_DATA_DIR`（默认 `derived/`，已忽略），聚合表写入 `RESULTS_DIR`，图件写入 `FIGURES_DIR`。建模阶段主要耗时在 1,000 次患者聚类自助法。`config/paths.env` 切勿提交。
 
+- **端到端已验证。** 用本仓库脚本重跑，`run_causal_mediation_icm.py` 可逐字节复现全部 12 张表（534 秒，含 1,000 次聚类自助法），`generate_icm_figures.py` 可像素级复现全部 8 张图（2026-12-29 验证）。
+
 ## 结果清单
 
 **主要展示项**：Table 1 四库基线；Table 2 第一阶段复苏目标试验（高渗 vs 晶体液、等渗 vs 晶体液、头对头）；Table 3 第二阶段因果中介（各中介与结局的总效应、间接效应、直接效应）；Table 4 中介亚组及 *P*<sub>interaction</sub> 与 BH-FDR *q* 值；Figure 1–5。

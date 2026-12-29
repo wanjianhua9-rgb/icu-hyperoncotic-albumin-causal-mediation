@@ -62,6 +62,8 @@ bash run_all.sh --full          # extract -> analyse -> figures
 
 Patient-level outputs go to `D8_DATA_DIR` (default `derived/`, git-ignored), aggregate tables to `RESULTS_DIR`, figures to `FIGURES_DIR`. The 1,000-replicate patient-cluster bootstrap dominates the runtime of the analysis stage. Never commit `config/paths.env`.
 
+- **Verified end-to-end.** From the shipped scripts, `run_causal_mediation_icm.py` regenerates all 12 tables byte-identically (534 s, 1,000 cluster bootstraps included) and `generate_icm_figures.py` regenerates all 8 figures pixel-identically to the published versions (2026-12-29 check).
+
 ## Result inventory
 
 **Main display items.** Table 1 four-database baseline; Table 2 Phase-1 resuscitation target trial (hyperoncotic vs crystalloid, iso-oncotic vs crystalloid, head-to-head); Table 3 Phase-2 causal mediation (total, indirect and direct effects across mediators and outcomes); Table 4 mediation subgroups with *P*<sub>interaction</sub> and BH-FDR *q*; Figures 1–5.
